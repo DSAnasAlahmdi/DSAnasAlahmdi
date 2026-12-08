@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Anas Alahmdi 👋</h1>
+<h1 align="center">Hi, I'm Anas Alahmdi</h1>
 <h3 align="center">Data Science Graduate · Machine Learning · NLP · Data Analytics</h3>
 
 <p align="center">
@@ -9,36 +9,32 @@
 
 ---
 
-### 🧑‍💻 About Me
+### About Me
 
-- 🎓 **B.Sc. in Data Science** — Umm Al-Qura University (2026)
-- 💼 Former **IT Trainee at Al-Wataniya Insurance Company** — SQL, data management, archiving and reporting
-- 🤖 I build **predictive models, AI-assisted solutions and dashboards** that turn data into decisions
-- 🌍 Languages: Arabic · English
-- 🤝 Open to opportunities in Data Science, Machine Learning and Data Analytics
+- **B.Sc. in Data Science** — Umm Al-Qura University (2026)
+- Former **IT Trainee at Al-Wataniya Insurance Company** — SQL, data management, archiving and reporting
+- I build **predictive models, AI-assisted solutions and dashboards** that turn data into decisions
+- Languages: Arabic · English
+- Open to opportunities in Data Science, Machine Learning and Data Analytics
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-**🏟️ Predictive Crowd Management — King Abdullah Sports City Stadium** *(Graduation Project, 2026)*
+**Predictive Crowd Management — King Abdullah Sports City Stadium** *(Graduation Project, 2026)*
 - ML decision-support system that predicts stadium gate congestion and processing time
 - Engineered temporal, spatial, operational, environmental and attendance features
 - Final classifier: **97.82% accuracy · 97.03% Macro-F1**
 - Dijkstra's shortest-path routing + an interactive five-tab dashboard for monitoring, route guidance, forecasting, simulation and evaluation
 
-**🎙️ Arabic Speech Assessment Platform using LLMs** · `Python` `Gemini API` `Gradio`
+**Arabic Speech Assessment Platform using LLMs** · `Python` `Gemini API` `Gradio`
 - Upload Arabic audio → normalized 16 kHz WAV → Arabic transcript with Gemini models
 - Automated CEFR-style rubric: grammar, vocabulary, fluency, coherence, task completion and pronunciation
 - Compared Gemini 2.5 Pro, Flash and Flash-Lite, with exports to CSV and run bundles
 
-**📚 Academic Projects** · `Java` `Python`
-- Restaurant Management System (Java)
-- Car Price Analysis (Python)
-
 ---
 
-### 🛠️ Skills & Tools
+### Skills & Tools
 
 **Languages**
 
@@ -74,7 +70,7 @@
 
 ---
 
-### 📜 Courses
+### Courses
 
 - EYOUTH Learning Plan — IBM
 - Project Based Learning Programme in Data Analysis
@@ -82,11 +78,11 @@
 
 ---
 
-### 📈 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=DSAnasAlahmdi&show_icons=true&hide_border=true" alt="GitHub Stats" height="160"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DSAnasAlahmdi&layout=compact&hide_border=true" alt="Top Languages" height="160"/>
 </p>
 
-<p align="center">📫 Reach me at <a href="mailto:a.alahmdi@outlook.com">a.alahmdi@outlook.com</a></p>
+<p align="center">Reach me at <a href="mailto:a.alahmdi@outlook.com">a.alahmdi@outlook.com</a></p>
