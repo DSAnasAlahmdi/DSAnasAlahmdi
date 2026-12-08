@@ -43,7 +43,8 @@ Machine learning decision-support system that predicts stadium gate congestion a
 
 `Python` `Scikit-learn` `Pandas` `Gradient Boosting` `Dijkstra` `HTML/JS`
 
-### Arabic Speech Assessment Platform using LLMs
+### [Arabic Speech Assessment Platform using LLMs](https://github.com/DSAnasAlahmdi/Arabic-Speech-Assessment)
+*Course Project · 2026 · Team of 2*
 
 Web application that transcribes and evaluates spoken Arabic using Google Gemini models.
 - Audio pipeline that normalizes uploads to 16 kHz WAV and generates Arabic transcripts
