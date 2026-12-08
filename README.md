@@ -21,7 +21,7 @@
 
 ### Featured Projects
 
-**Predictive Crowd Management — King Abdullah Sports City Stadium** *(Graduation Project, 2026)*
+**[Predictive Crowd Management — King Abdullah Sports City Stadium](https://github.com/DSAnasAlahmdi/KASC-Crowd-Management)** *(Graduation Project, 2026 · Team of 4)*
 - ML decision-support system that predicts stadium gate congestion and processing time
 - Engineered temporal, spatial, operational, environmental and attendance features
 - Final classifier: **97.82% accuracy · 97.03% Macro-F1**
