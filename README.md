@@ -12,6 +12,7 @@
 ### About Me
 
 - **B.Sc. in Data Science** — Umm Al-Qura University (2026)
+- Graduation Project: [KASC Crowd Management System](https://github.com/DSAnasAlahmdi/KASC-Crowd-Management)
 - Former **IT Trainee at Al-Wataniya Insurance Company** — SQL, data management, archiving and reporting
 - I build **predictive models, AI-assisted solutions and dashboards** that turn data into decisions
 - Languages: Arabic · English
