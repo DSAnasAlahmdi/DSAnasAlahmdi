@@ -2,7 +2,7 @@
 <p align="center"><b>Data Science Graduate</b> · Machine Learning · NLP · Data Analytics</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anas-a-9a8275342"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/anas-alahmdi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:a.alahmdi@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Makkah,%20Saudi%20Arabia-006C35?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
